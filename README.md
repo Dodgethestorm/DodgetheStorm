@@ -2,7 +2,7 @@
 Computer Science student at UCF with an AI minor, graduating Summer 2027.
 
 ## Featured project
-[TCG Deck Builder](https://github.com/TAvital04/card-deck-builder): I worked on the database side (MongoDB, Mongoose) on a five-person team.
+[TCG Deck Builder](https://github.com/TAvital04/card-deck-builder): I worked on the database side (MongoDB, Mongoose) with a five-person team.
 
 ## Skills
 Python, JavaScript, Node.js, MongoDB, Git
